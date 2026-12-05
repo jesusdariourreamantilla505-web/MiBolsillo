@@ -1,0 +1,65 @@
+gastos = []
+
+
+def mostrar_menu():
+    print("\nMIBOLSILLO")
+    print("===")
+    print("FONDO DE EMPLEADOS UNIDOS")
+    print("1. Registrar gasto")
+    print("2. Listar gastos")
+    print("3. Ver total gastado")
+    print("4. Salir")
+    print("===")
+
+
+def registrar_gasto():
+    descripcion = input("Descripción: ").strip()
+    categoria = input("Categoría: ").strip()
+    valor = float(input("Valor: ").strip())
+
+    gasto = {
+        "descripcion": descripcion,
+        "categoria": categoria,
+        "valor": valor,
+    }
+    gastos.append(gasto)
+    print(f'Gasto "{descripcion}" registrado correctamente.')
+
+
+def listar_gastos():
+    if not gastos:
+        print("No hay gastos registrados.")
+        return
+
+    print("\n--- Gastos registrados ---")
+    for i, gasto in enumerate(gastos, start=1):
+        print(f"{i}. {gasto['descripcion']} - {gasto['categoria']} - ${gasto['valor']:.0f}")
+
+
+def ver_total_gastado():
+    total = sum(gasto["valor"] for gasto in gastos)
+    print(f"\nGastos registrados: {len(gastos)}")
+    print(f"Total gastado: ${total:,.0f}".replace(",", "."))
+
+
+def main():
+    while True:
+        mostrar_menu()
+        opcion = input("Seleccione una opción: ").strip()
+        print("=====")
+
+        if opcion == "1":
+            registrar_gasto()
+        elif opcion == "2":
+            listar_gastos()
+        elif opcion == "3":
+            ver_total_gastado()
+        elif opcion == "4":
+            print("Saliendo del programa...")
+            break
+        else:
+            print("Opción no válida. Intente nuevamente.")
+
+
+if __name__ == "__main__":
+    main()
