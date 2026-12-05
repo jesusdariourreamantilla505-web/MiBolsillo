@@ -25,9 +25,9 @@ https://github.com/jesusdariourreamantilla505-web/MiBolsillo.git
 ## Capturas
 * **Clone:** `![clone](clone.png)`
 * **Pull:** `![pull](pull.png)`
-* **Push:** `![push](push.png)`
+* **Push:** `![push](capturas/push.png)`
 * **Merge:** `![merge](merge.png)`
-* **Conflicto:** `![conflicto](conflicto.png)`
+* **Conflicto:** `![error](error.jpg)`
 * **Revert:** `![revert](revert.png)`
 
 ## Conflicto de merge
