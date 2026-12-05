@@ -1,2 +1,34 @@
 # MiBolsillo
 proyecto que nos dejo el profesor el dia 3 de diciembre de 2026
+
+# MiBolsillo
+
+Programa en Python por consola para registrar gastos, listarlos y ver el total gastado, trabajando en pareja con Git y GitHub.
+
+## Integrantes y qué hizo cada uno
+* **Estudiante A:** [Jesus Dario Urrea Mantilla] — Repo inicial, `main.py`, `.gitignore`, `README.md`, rama `feature/registrar-gasto`, conflicto y `git revert`.
+* **Estudiante B:** [Edward Camilo Diaz] — Clonó el repo, trabajó `feature/listar-total` y `fix/validar-valor`, sincronizó cambios y apoyó en la documentación.
+
+## Enlace al repositorio
+https://github.com/jesusdariourreamantilla505-web/MiBolsillo.git
+
+## Comandos de Git utilizados
+* `git config --global user.name` / `user.email`: configura autoría de los commits.
+* `git init` / `git remote add origin`: crea el repo local y lo conecta a GitHub.
+* `git clone`: descarga el repo remoto a la PC.
+* `git checkout -b` / `git checkout`: crea y cambia de ramas.
+* `git add` / `git commit -m`: guarda cambios en el historial.
+* `git pull` / `git push`: baja y sube cambios con GitHub.
+* `git merge`: une una rama a `main`.
+* `git revert`: deshace un commit creando uno nuevo sin borrar el historial.
+
+## Capturas
+* **Clone:** `![clone](clone.png)`
+* **Pull:** `![pull](pull.png)`
+* **Push:** `![push](push.png)`
+* **Merge:** `![merge](merge.png)`
+* **Conflicto:** `![conflicto](conflicto.png)`
+* **Revert:** `![revert](revert.png)`
+
+## Conflicto de merge
+Editamos la misma línea en ramas distintas y resolvimos el conflicto eligiendo **[Current Change / Incoming Change / Both Changes]**. Elegimos esa opción porque [explica en 1 línea por qué sirve], y descartamos las otras dos porque [explica en 1 línea qué perdías o rompías].
