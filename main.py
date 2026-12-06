@@ -56,6 +56,13 @@ def ver_total_gastado():
                 suma = suma + gasto["valor"]
         print(categoria, "=", suma)
 
+    if len(gastos) > 0:
+        mayor = gastos[0]
+        for gasto in gastos:
+            if gasto["valor"] > mayor["valor"]:
+                mayor = gasto
+        print("El gasto mas caro fue:", mayor["descripcion"], "con", mayor["valor"])
+
 
 def main():
     while True:
