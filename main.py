@@ -35,11 +35,33 @@ def listar_gastos():
     for i, gasto in enumerate(gastos, start=1):
         print(f"{i}. {gasto['descripcion']} - {gasto['categoria']} - ${gasto['valor']:.0f}")
 
+    print("Cantidad de gastos:", len(gastos))
+
 
 def ver_total_gastado():
     total = sum(gasto["valor"] for gasto in gastos)
     print(f"\nGastos registrados: {len(gastos)}")
     print(f"Total gastado: ${total:,.0f}".replace(",", "."))
+
+    print("Total por categoria:")
+    categorias = []
+    for gasto in gastos:
+        if gasto["categoria"] not in categorias:
+            categorias.append(gasto["categoria"])
+
+    for categoria in categorias:
+        suma = 0
+        for gasto in gastos:
+            if gasto["categoria"] == categoria:
+                suma = suma + gasto["valor"]
+        print(categoria, "=", suma)
+
+    if len(gastos) > 0:
+        mayor = gastos[0]
+        for gasto in gastos:
+            if gasto["valor"] > mayor["valor"]:
+                mayor = gasto
+        print("El gasto mas caro fue:", mayor["descripcion"], "con", mayor["valor"])
 
 
 def main():
