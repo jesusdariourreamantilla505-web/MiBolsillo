@@ -43,6 +43,19 @@ def ver_total_gastado():
     print(f"\nGastos registrados: {len(gastos)}")
     print(f"Total gastado: ${total:,.0f}".replace(",", "."))
 
+    print("Total por categoria:")
+    categorias = []
+    for gasto in gastos:
+        if gasto["categoria"] not in categorias:
+            categorias.append(gasto["categoria"])
+
+    for categoria in categorias:
+        suma = 0
+        for gasto in gastos:
+            if gasto["categoria"] == categoria:
+                suma = suma + gasto["valor"]
+        print(categoria, "=", suma)
+
 
 def main():
     while True:
