@@ -15,7 +15,11 @@ def mostrar_menu():
 def registrar_gasto():
     descripcion = input("Descripción: ").strip()
     categoria = input("Categoría: ").strip()
-    valor = float(input("Valor: ").strip())
+    valor = input("Valor: ")
+    while not valor.isdigit():
+        print("El valor debe ser un numero. Intente nuevamente.")
+        valor = input("Valor: ")
+    valor = float(valor)
 
     gasto = {
         "descripcion": descripcion,
