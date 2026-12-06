@@ -22,6 +22,17 @@ https://github.com/jesusdariourreamantilla505-web/MiBolsillo.git
 * `git merge`: une una rama a `main`.
 * `git revert`: deshace un commit creando uno nuevo sin borrar el historial.
 
+## Lo que hice como Estudiante B (Edward)
+1. Puse mi nombre y mi correo en Git con `git config --global user.name` y `git config --global user.email`.
+2. Cloné el repo de mi compañero con `git clone` y antes de trabajar hice `git pull origin main` para tener lo último.
+3. Hice la rama `feature/listar-total` con `git checkout -b`. Ahí agregué:
+   * Que al final de la lista salga cuántos gastos hay.
+   * Que al ver el total salga cuánto se gastó en cada categoría.
+   * Que salga cuál fue el gasto más caro.
+4. La subí con `git push`, la uní a `main` con `git merge` y después la borré.
+5. Hice la rama `fix/validar-valor`. Ahora el programa no deja poner letras, números negativos ni cero en el valor; si pasa, te lo vuelve a pedir.
+6. También la uní a `main`, la subí y la borré.
+
 ## Capturas
 * **Clone:** `![clone](clone.png)`
 * **Pull:** `![pull](pull.png)`
