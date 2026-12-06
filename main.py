@@ -35,6 +35,8 @@ def listar_gastos():
     for i, gasto in enumerate(gastos, start=1):
         print(f"{i}. {gasto['descripcion']} - {gasto['categoria']} - ${gasto['valor']:.0f}")
 
+    print("Cantidad de gastos:", len(gastos))
+
 
 def ver_total_gastado():
     total = sum(gasto["valor"] for gasto in gastos)
