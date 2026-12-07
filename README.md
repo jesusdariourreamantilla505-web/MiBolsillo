@@ -58,5 +58,10 @@ https://github.com/jesusdariourreamantilla505-web/MiBolsillo.git
 
 ![revert](capturas/revert.png)
 
+## Revert
+Para probar `git revert` dañamos el programa a propósito: en el commit `fix: cambiar suma por resta en categorias para prueba de revert` el total por categoría restaba en vez de sumar, y además el código quedó mal acomodado.
+
+Ese commit ya estaba subido a GitHub, así que no lo borramos. Usamos `git revert`, que crea un commit nuevo que deja todo como estaba antes. Así en el historial se ve el commit con el error y justo después el commit `Revert "..."` que lo arregla. Después subimos todo con `git push`.
+
 ## Conflicto de merge
 Editamos la misma línea en ramas distintas y resolvimos el conflicto eligiendo **[Current Change / Incoming Change / Both Changes]**. Elegimos esa opción porque [explica en 1 línea por qué sirve], y descartamos las otras dos porque [explica en 1 línea qué perdías o rompías].
