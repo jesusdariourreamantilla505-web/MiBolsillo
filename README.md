@@ -64,4 +64,10 @@ Para probar `git revert` dañamos el programa a propósito: en el commit `fix: c
 Ese commit ya estaba subido a GitHub, así que no lo borramos. Usamos `git revert`, que crea un commit nuevo que deja todo como estaba antes. Así en el historial se ve el commit con el error y justo después el commit `Revert "..."` que lo arregla. Después subimos todo con `git push`.
 
 ## Conflicto de merge
-Editamos la misma línea en ramas distintas y resolvimos el conflicto eligiendo **[Current Change / Incoming Change / Both Changes]**. Elegimos esa opción porque [explica en 1 línea por qué sirve], y descartamos las otras dos porque [explica en 1 línea qué perdías o rompías].
+Los dos cambiamos la misma línea: el título del menú en `main.py`. En `main` quedó `MIBOLSILLO - CONTROL DE GASTOS` y en la rama `feature/registrar-gasto` se puso `MIBOLSILLO - MIS GASTOS`. Al hacer `git merge feature/registrar-gasto` Git no supo cuál dejar y salió el conflicto.
+
+Lo resolvimos en VS Code eligiendo **Accept Current Change**.
+
+* **Por qué Current:** deja el título que ya estaba en `main`, "CONTROL DE GASTOS", que dice mejor para qué sirve el programa.
+* **Por qué no Incoming:** se perdía el título de `main` y "MIS GASTOS" dice menos.
+* **Por qué no Both:** salían los dos títulos, uno debajo del otro, y el menú se veía repetido y feo.
