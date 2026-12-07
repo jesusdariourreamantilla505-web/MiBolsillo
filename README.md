@@ -34,12 +34,29 @@ https://github.com/jesusdariourreamantilla505-web/MiBolsillo.git
 6. También la uní a `main`, la subí y la borré.
 
 ## Capturas
-* **Clone:** `![clone](clone.png)`
-* **Pull:** `![pull](pull.png)`
-* **Push:** `![push](capturas/push.png)`
-* **Merge:** `![merge](merge.png)`
-* **Conflicto:** `![error](error.jpg)`
-* **Revert:** `![revert](revert.png)`
+**Clone:**
+
+![clone](capturas/clone.png)
+
+**Pull:**
+
+![pull](capturas/pull.png)
+
+**Push:**
+
+![push](capturas/push.png)
+
+**Merge:**
+
+![merge](capturas/merge.png)
+
+**Conflicto:**
+
+![conflicto](capturas/conflicto.png)
+
+**Revert:**
+
+![revert](capturas/revert.png)
 
 ## Conflicto de merge
 Editamos la misma línea en ramas distintas y resolvimos el conflicto eligiendo **[Current Change / Incoming Change / Both Changes]**. Elegimos esa opción porque [explica en 1 línea por qué sirve], y descartamos las otras dos porque [explica en 1 línea qué perdías o rompías].
