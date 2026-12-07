@@ -2,7 +2,7 @@ gastos = []
 
 
 def mostrar_menu():
-    print("\nMIBOLSILLO APP")
+    print("\nMIBOLSILLO -- REGISTRO DE GASTOS")
     print("===")
     print("FONDO DE EMPLEADOS UNIDOS")
     print("1. Registrar gasto")
@@ -53,17 +53,16 @@ def ver_total_gastado():
         if gasto["categoria"] not in categorias:
             categorias.append(gasto["categoria"])
 
-   
+    for categoria in categorias:
+        suma = 0
+        for gasto in gastos:
+            if gasto["categoria"] == categoria:
+                suma = suma + gasto["valor"]
+        print(categoria, "=", suma)
 
     if len(gastos) > 0:
         mayor = gastos[0]
-        for gasto in gastos:for categoria in categorias:
-    suma = 0
-    for gasto in gastos:
-        if gasto["categoria"] == categoria:
-            suma = suma - gasto["valor"]
-    print(categoria, "=", suma)
-    
+        for gasto in gastos:
             if gasto["valor"] > mayor["valor"]:
                 mayor = gasto
         print("El gasto mas caro fue:", mayor["descripcion"], "con", mayor["valor"])
