@@ -2,7 +2,7 @@ gastos = []
 
 
 def mostrar_menu():
-    print("\nMIBOLSILLO")
+    print("\nMIBOLSILLO - MIS GASTOS")
     print("===")
     print("FONDO DE EMPLEADOS UNIDOS")
     print("1. Registrar gasto")
